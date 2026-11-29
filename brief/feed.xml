@@ -5,13 +5,23 @@
     <link>https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml</link>
     <description>A fast weekday briefing on markets, AI, Databricks and Aays, with one deep dive and a talking point to practise. General information, not financial advice.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 26 Nov 2026 22:28:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:38:05 +0000</lastBuildDate>
     <atom:link href="https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Ankur Tripathi</itunes:author>
     <itunes:image href="https://tripsankur.github.io/ai-tutor-feed/brief/cover-sunrise.png"/>
     <itunes:category text="Business"/>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Morning Brief · Mon 30 Nov 2026 · Selling data work when rates keep rising</title>
+      <description>Morning Ankur! Happy Monday. Markets had a strong finish to last week, so let&#x27;s catch up, then one big idea for the week ahead. At home, the A S X 200 had its best week since August. It closed Friday at about eight thousand eight hundred and thirty, up nearly three percent for the week. WiseTech jum</description>
+      <enclosure url="https://tripsankur.github.io/ai-tutor-feed/brief/audio/2026-11-30.mp3" length="1491366" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-11-30</guid>
+      <pubDate>Sun, 29 Nov 2026 20:45:00 +0000</pubDate>
+      <itunes:duration>00:03:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief · Fri 27 Nov 2026 · Governed AI agents are the new product</title>
       <description>Morning Ankur! It&#x27;s Friday. Wall Street took Thursday off for Thanksgiving, so it was a quiet night. Let&#x27;s do the headlines, then one big idea you can use in your next client chat. At home, the A S X 200 bounced back. It finished up nearly one percent, at about eight thousand seven hundred and sixty</description>
