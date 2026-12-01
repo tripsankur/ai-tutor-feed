@@ -5,13 +5,23 @@
     <link>https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml</link>
     <description>A fast weekday briefing on markets, AI, Databricks and Aays, with one deep dive and a talking point to practise. General information, not financial advice.</description>
     <language>en-au</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:38:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:52:57 +0000</lastBuildDate>
     <atom:link href="https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Ankur Tripathi</itunes:author>
     <itunes:image href="https://tripsankur.github.io/ai-tutor-feed/brief/cover-sunrise.png"/>
     <itunes:category text="Business"/>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Morning Brief · Wed 02 Dec 2026 · Don&#x27;t bet the business on one AI model</title>
+      <description>Morning Ankur! It&#x27;s Wednesday. Big day at home, with growth numbers out at eleven thirty. But first, the AI world had a very unusual week. Let&#x27;s get into it. At home, the A S X 200 kept climbing on Tuesday. It looks like it pushed above nine thousand for the first time in a couple of weeks, up nearl</description>
+      <enclosure url="https://tripsankur.github.io/ai-tutor-feed/brief/audio/2026-12-02.mp3" length="1526694" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-02</guid>
+      <pubDate>Tue, 01 Dec 2026 20:45:00 +0000</pubDate>
+      <itunes:duration>00:03:10</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief · Tue 01 Dec 2026 · Put a dollar number on AI</title>
       <description>Morning Ankur! It&#x27;s Tuesday, the first of December. Markets kept climbing, AI safety made headlines, and there&#x27;s a great lesson for your pitches today. At home, the A S X 200 rose about one percent on Monday, to around eight thousand nine hundred and thirty. That&#x27;s its best close in two weeks. Banks</description>
