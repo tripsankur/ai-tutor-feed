@@ -5,13 +5,23 @@
     <link>https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml</link>
     <description>A fast weekday briefing on markets, AI, Databricks and Aays, with one deep dive and a talking point to practise. General information, not financial advice.</description>
     <language>en-au</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:52:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:39:34 +0000</lastBuildDate>
     <atom:link href="https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Ankur Tripathi</itunes:author>
     <itunes:image href="https://tripsankur.github.io/ai-tutor-feed/brief/cover-sunrise.png"/>
     <itunes:category text="Business"/>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Morning Brief · Thu 03 Dec 2026 · Data centres just showed up in the GDP numbers</title>
+      <description>Morning Ankur! It&#x27;s Thursday. Yesterday the AI build-out stopped being a story about America. It showed up right inside Australia&#x27;s own growth numbers. Let&#x27;s get into it. At home, the A S X 200 closed up about eight tenths of a percent, at nine thousand and sixty-six. That&#x27;s five wins in a row, and </description>
+      <enclosure url="https://tripsankur.github.io/ai-tutor-feed/brief/audio/2026-12-03.mp3" length="1600614" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-03</guid>
+      <pubDate>Wed, 02 Dec 2026 20:45:00 +0000</pubDate>
+      <itunes:duration>00:03:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief · Wed 02 Dec 2026 · Don&#x27;t bet the business on one AI model</title>
       <description>Morning Ankur! It&#x27;s Wednesday. Big day at home, with growth numbers out at eleven thirty. But first, the AI world had a very unusual week. Let&#x27;s get into it. At home, the A S X 200 kept climbing on Tuesday. It looks like it pushed above nine thousand for the first time in a couple of weeks, up nearl</description>
