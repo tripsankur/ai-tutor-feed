@@ -5,13 +5,23 @@
     <link>https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml</link>
     <description>A fast weekday briefing on markets, AI, Databricks and Aays, with one deep dive and a talking point to practise. General information, not financial advice.</description>
     <language>en-au</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:38:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:56:27 +0000</lastBuildDate>
     <atom:link href="https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Ankur Tripathi</itunes:author>
     <itunes:image href="https://tripsankur.github.io/ai-tutor-feed/brief/cover-sunrise.png"/>
     <itunes:category text="Business"/>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Morning Brief · Tue 08 Dec 2026 · AI connectors are the new front door</title>
+      <description>Morning Ankur! It&#x27;s Tuesday, and it&#x27;s R B A day. But the story I want you to hold onto today is a quieter one. Over the weekend, a company most people have never heard of went dark. And it tells you exactly where AI risk is moving. Let&#x27;s get into it. Quick headlines first. At home, the A S X 200 sli</description>
+      <enclosure url="https://tripsankur.github.io/ai-tutor-feed/brief/audio/2026-12-08.mp3" length="1619430" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-08</guid>
+      <pubDate>Mon, 07 Dec 2026 20:45:00 +0000</pubDate>
+      <itunes:duration>00:03:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief · Mon 07 Dec 2026 · When the AI hype wobbles, governed data wins</title>
       <description>Morning Ankur! It&#x27;s Monday. On Friday, the AI trade had its worst day in a while. OpenAI&#x27;s growth stalled, Nvidia missed a filing deadline, and the Nasdaq dropped more than two percent. So let&#x27;s talk about what that means for the work you sell. Quick headlines first. At home, the A S X 200 closed Fr</description>
