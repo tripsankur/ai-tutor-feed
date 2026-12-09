@@ -5,13 +5,23 @@
     <link>https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml</link>
     <description>A fast weekday briefing on markets, AI, Databricks and Aays, with one deep dive and a talking point to practise. General information, not financial advice.</description>
     <language>en-au</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:37:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:37:45 +0000</lastBuildDate>
     <atom:link href="https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Ankur Tripathi</itunes:author>
     <itunes:image href="https://tripsankur.github.io/ai-tutor-feed/brief/cover-sunrise.png"/>
     <itunes:category text="Business"/>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Morning Brief · Thu 10 Dec 2026 · When money gets dearer, cheap AI wins</title>
+      <description>Morning Ankur! It&#x27;s Thursday. Overnight, the US Federal Reserve raised rates again, and it hinted at two more rises next year. Money is getting more expensive on both sides of the Pacific. So today, let&#x27;s talk about what kind of AI project still gets funded when that happens. Quick headlines first. </description>
+      <enclosure url="https://tripsankur.github.io/ai-tutor-feed/brief/audio/2026-12-10.mp3" length="1550118" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 20:45:00 +0000</pubDate>
+      <itunes:duration>00:03:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief · Wed 09 Dec 2026 · Shrink the blast radius</title>
       <description>Morning Ankur! It&#x27;s Wednesday. Yesterday, one hack at Woolworths ended up switching off online shopping at Big W, B W S and Dan Murphy&#x27;s too. That&#x27;s a lesson in blast radius. And it&#x27;s one you can sell. Let&#x27;s get into it. Quick headlines first. The R B A held the cash rate at four point eight five pe</description>
