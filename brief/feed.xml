@@ -5,13 +5,23 @@
     <link>https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml</link>
     <description>A fast weekday briefing on markets, AI, Databricks and Aays, with one deep dive and a talking point to practise. General information, not financial advice.</description>
     <language>en-au</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:37:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:37:24 +0000</lastBuildDate>
     <atom:link href="https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Ankur Tripathi</itunes:author>
     <itunes:image href="https://tripsankur.github.io/ai-tutor-feed/brief/cover-sunrise.png"/>
     <itunes:category text="Business"/>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Morning Brief · Fri 11 Dec 2026 · Ten breaches in ten days</title>
+      <description>Morning Ankur! It&#x27;s Friday. And here&#x27;s a number to sit with. In about ten days, at least ten Australian companies have reported cyber incidents. Woolworths, NAB, Australia Post, Crown, and more. Yesterday, the regulators called the whole financial system into one room. Let&#x27;s get into it. Quick headl</description>
+      <enclosure url="https://tripsankur.github.io/ai-tutor-feed/brief/audio/2026-12-11.mp3" length="1626918" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-11</guid>
+      <pubDate>Thu, 10 Dec 2026 20:45:00 +0000</pubDate>
+      <itunes:duration>00:03:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief · Thu 10 Dec 2026 · When money gets dearer, cheap AI wins</title>
       <description>Morning Ankur! It&#x27;s Thursday. Overnight, the US Federal Reserve raised rates again, and it hinted at two more rises next year. Money is getting more expensive on both sides of the Pacific. So today, let&#x27;s talk about what kind of AI project still gets funded when that happens. Quick headlines first. </description>
