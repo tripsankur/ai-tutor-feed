@@ -5,13 +5,23 @@
     <link>https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml</link>
     <description>A fast weekday briefing on markets, AI, Databricks and Aays, with one deep dive and a talking point to practise. General information, not financial advice.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:37:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:37:12 +0000</lastBuildDate>
     <atom:link href="https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Ankur Tripathi</itunes:author>
     <itunes:image href="https://tripsankur.github.io/ai-tutor-feed/brief/cover-sunrise.png"/>
     <itunes:category text="Business"/>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Morning Brief · Mon 14 Dec 2026 · The AI money question</title>
+      <description>Morning Ankur! It&#x27;s Monday. Last week was the roughest week in markets for a while. And underneath it was one big question. Who&#x27;s actually paying for all these AI data centres? Let&#x27;s get into it. Quick headlines first. At home, the A S X 200 fell almost two and a half percent on Friday, to eight tho</description>
+      <enclosure url="https://tripsankur.github.io/ai-tutor-feed/brief/audio/2026-12-14.mp3" length="1667046" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-14</guid>
+      <pubDate>Sun, 13 Dec 2026 20:45:00 +0000</pubDate>
+      <itunes:duration>00:03:28</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief · Fri 11 Dec 2026 · Ten breaches in ten days</title>
       <description>Morning Ankur! It&#x27;s Friday. And here&#x27;s a number to sit with. In about ten days, at least ten Australian companies have reported cyber incidents. Woolworths, NAB, Australia Post, Crown, and more. Yesterday, the regulators called the whole financial system into one room. Let&#x27;s get into it. Quick headl</description>
