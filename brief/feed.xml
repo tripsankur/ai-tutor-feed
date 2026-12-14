@@ -5,13 +5,23 @@
     <link>https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml</link>
     <description>A fast weekday briefing on markets, AI, Databricks and Aays, with one deep dive and a talking point to practise. General information, not financial advice.</description>
     <language>en-au</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:37:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:37:24 +0000</lastBuildDate>
     <atom:link href="https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Ankur Tripathi</itunes:author>
     <itunes:image href="https://tripsankur.github.io/ai-tutor-feed/brief/cover-sunrise.png"/>
     <itunes:category text="Business"/>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Morning Brief · Tue 15 Dec 2026 · A breach now has a price tag</title>
+      <description>Morning Ankur! It&#x27;s Tuesday. For two weeks we&#x27;ve talked about the cyber wave hitting Australian companies. Yesterday, it finally got a dollar figure. Woolworths says the attack has already cost it about a hundred and eighty million dollars in sales. Let&#x27;s get into it. Quick headlines first. At home,</description>
+      <enclosure url="https://tripsankur.github.io/ai-tutor-feed/brief/audio/2026-12-15.mp3" length="1682790" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-15</guid>
+      <pubDate>Mon, 14 Dec 2026 20:45:00 +0000</pubDate>
+      <itunes:duration>00:03:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief · Mon 14 Dec 2026 · The AI money question</title>
       <description>Morning Ankur! It&#x27;s Monday. Last week was the roughest week in markets for a while. And underneath it was one big question. Who&#x27;s actually paying for all these AI data centres? Let&#x27;s get into it. Quick headlines first. At home, the A S X 200 fell almost two and a half percent on Friday, to eight tho</description>
