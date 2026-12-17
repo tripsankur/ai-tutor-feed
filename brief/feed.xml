@@ -5,13 +5,23 @@
     <link>https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml</link>
     <description>A fast weekday briefing on markets, AI, Databricks and Aays, with one deep dive and a talking point to practise. General information, not financial advice.</description>
     <language>en-au</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:37:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:37:33 +0000</lastBuildDate>
     <atom:link href="https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Ankur Tripathi</itunes:author>
     <itunes:image href="https://tripsankur.github.io/ai-tutor-feed/brief/cover-sunrise.png"/>
     <itunes:category text="Business"/>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Morning Brief · Fri 18 Dec 2026 · the end of the dashboard factory</title>
+      <description>Good morning, and welcome to your Morning Brief for Friday the eighteenth of December. Here&#x27;s a question to start your day. What happens to your team when business users can build their own dashboards, just by asking? Databricks shipped exactly that this week. We&#x27;ll dig in. First, the headlines. Job</description>
+      <enclosure url="https://tripsankur.github.io/ai-tutor-feed/brief/audio/2026-12-18.mp3" length="1747494" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-18</guid>
+      <pubDate>Thu, 17 Dec 2026 20:45:00 +0000</pubDate>
+      <itunes:duration>00:03:38</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief · Thu 17 Dec 2026 · one copy of the data</title>
       <description>Good morning, and welcome to your Morning Brief for Thursday the seventeenth of December. It was a rough day yesterday. But hidden in the Databricks release notes is a change that could save your clients a whole system. We&#x27;ll get to that. First, the headlines. The A S X 200 fell about one point thre</description>
