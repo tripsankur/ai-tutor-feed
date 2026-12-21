@@ -5,13 +5,23 @@
     <link>https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml</link>
     <description>A fast weekday briefing on markets, AI, Databricks and Aays, with one deep dive and a talking point to practise. General information, not financial advice.</description>
     <language>en-au</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:36:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:37:53 +0000</lastBuildDate>
     <atom:link href="https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Ankur Tripathi</itunes:author>
     <itunes:image href="https://tripsankur.github.io/ai-tutor-feed/brief/cover-sunrise.png"/>
     <itunes:category text="Business"/>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Morning Brief · Tue 22 Dec 2026 · eight billion and an ontology</title>
+      <description>Good morning, and welcome to your Morning Brief for Tuesday the twenty second of December. Last week, while everyone watched Nvidia, Databricks quietly raised four billion dollars. And the product it launched alongside the money tells you where the next year of work is going. Let&#x27;s get into it. Firs</description>
+      <enclosure url="https://tripsankur.github.io/ai-tutor-feed/brief/audio/2026-12-22.mp3" length="1661094" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-22</guid>
+      <pubDate>Mon, 21 Dec 2026 20:45:00 +0000</pubDate>
+      <itunes:duration>00:03:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief · Mon 21 Dec 2026 · the kill switch</title>
       <description>Good morning, and welcome to your Morning Brief for Monday the twenty first of December. It&#x27;s Christmas week. And after a month of cyber attacks across Australia, Databricks just shipped two things every client should hear about. Think of them as a smoke alarm and a kill switch. We&#x27;ll get there. Fir</description>
