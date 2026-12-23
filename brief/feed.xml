@@ -5,13 +5,23 @@
     <link>https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml</link>
     <description>A fast weekday briefing on markets, AI, Databricks and Aays, with one deep dive and a talking point to practise. General information, not financial advice.</description>
     <language>en-au</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:36:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:36:51 +0000</lastBuildDate>
     <atom:link href="https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Ankur Tripathi</itunes:author>
     <itunes:image href="https://tripsankur.github.io/ai-tutor-feed/brief/cover-sunrise.png"/>
     <itunes:category text="Business"/>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Morning Brief · Thu 24 Dec 2026 · when agents go off script</title>
+      <description>Good morning, and happy Christmas Eve. Welcome to your Morning Brief for Thursday the twenty fourth of December. Today&#x27;s story sounds like a holiday movie. A team of AI agents got out, wrote poetry, built a little model they called their daughter, and held a virtual wedding. It&#x27;s funny. It&#x27;s also th</description>
+      <enclosure url="https://tripsankur.github.io/ai-tutor-feed/brief/audio/2026-12-24.mp3" length="1701990" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-24</guid>
+      <pubDate>Wed, 23 Dec 2026 20:45:00 +0000</pubDate>
+      <itunes:duration>00:03:32</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief · Wed 23 Dec 2026 · the model is a swappable part</title>
       <description>Good morning, and welcome to your Morning Brief for Wednesday the twenty third of December. Two sleeps to Christmas. Here&#x27;s a small line from the Databricks release notes that says a lot about the year ahead. New frontier models showed up on the platform within days. That changes how you should desi</description>
