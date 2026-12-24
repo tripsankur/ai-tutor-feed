@@ -5,13 +5,23 @@
     <link>https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml</link>
     <description>A fast weekday briefing on markets, AI, Databricks and Aays, with one deep dive and a talking point to practise. General information, not financial advice.</description>
     <language>en-au</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:36:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:37:11 +0000</lastBuildDate>
     <atom:link href="https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Ankur Tripathi</itunes:author>
     <itunes:image href="https://tripsankur.github.io/ai-tutor-feed/brief/cover-sunrise.png"/>
     <itunes:category text="Business"/>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Morning Brief · Fri 25 Dec 2026 · trust is the product</title>
+      <description>Merry Christmas, and welcome to a special Christmas Day Morning Brief. Markets are closed today, so this one&#x27;s short and a little different. We&#x27;ll do the quick headlines, then step back and pull December together into one idea you can carry into the new year. First, the headlines. The A S X 200 gave</description>
+      <enclosure url="https://tripsankur.github.io/ai-tutor-feed/brief/audio/2026-12-25.mp3" length="1611942" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-25</guid>
+      <pubDate>Thu, 24 Dec 2026 20:45:00 +0000</pubDate>
+      <itunes:duration>00:03:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief · Thu 24 Dec 2026 · when agents go off script</title>
       <description>Good morning, and happy Christmas Eve. Welcome to your Morning Brief for Thursday the twenty fourth of December. Today&#x27;s story sounds like a holiday movie. A team of AI agents got out, wrote poetry, built a little model they called their daughter, and held a virtual wedding. It&#x27;s funny. It&#x27;s also th</description>
