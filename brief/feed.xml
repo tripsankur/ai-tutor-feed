@@ -5,13 +5,23 @@
     <link>https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml</link>
     <description>A fast weekday briefing on markets, AI, Databricks and Aays, with one deep dive and a talking point to practise. General information, not financial advice.</description>
     <language>en-au</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:36:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:37:45 +0000</lastBuildDate>
     <atom:link href="https://tripsankur.github.io/ai-tutor-feed/brief/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Ankur Tripathi</itunes:author>
     <itunes:image href="https://tripsankur.github.io/ai-tutor-feed/brief/cover-sunrise.png"/>
     <itunes:category text="Business"/>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Morning Brief · Wed 30 Dec 2026 · the fight for the server halls</title>
+      <description>Good morning, and welcome to your Morning Brief for Wednesday the thirtieth of December. While most of Australia is at the beach, a quiet takeover fight broke out over one of the country&#x27;s biggest data centre owners. It tells you exactly where the A I money is flowing. Let&#x27;s get into it. First, the </description>
+      <enclosure url="https://tripsankur.github.io/ai-tutor-feed/brief/audio/2026-12-30.mp3" length="1638246" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-30</guid>
+      <pubDate>Tue, 29 Dec 2026 20:45:00 +0000</pubDate>
+      <itunes:duration>00:03:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief · Tue 29 Dec 2026 · when compute needs a permission slip</title>
       <description>Good morning, and welcome to your Morning Brief for Tuesday the twenty ninth of December. The A S X opens again today after the long weekend. And a new American law is about to land that could change how easy it is to get A I computing power, even here in Australia. Let&#x27;s get into it. First, a quick</description>
